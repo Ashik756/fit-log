@@ -1,8 +1,11 @@
 @import "tailwindcss";
 
-@theme {
+@theme inline {
   --color-accent: #ccff00;
   --color-bg: #0a0a0a;
   --color-card: #1a1a1a;
   --color-line: #2a2a2a;
+
+  --font-sans: var(--font-inter);
+  --font-display: var(--font-oswald);
 }
