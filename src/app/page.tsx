@@ -1,7 +1,9 @@
-import { getAllWorkouts } from "@/utils/api";
+import Hero from "@/components/Hero";
 
-export default async function Home() {
-  const data = await getAllWorkouts();
-  console.log(data.length); // terminal-এ 12 আসা উচিত
-  return <div>test</div>;
+export default function Home() {
+  return (
+    <>
+      <Hero></Hero>
+    </>
+  );
 }
