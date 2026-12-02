@@ -5,6 +5,7 @@ import "react-toastify/ReactToastify.css";
 import { PlanProvider } from "@/context/PlanContext";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
+import { Suspense } from "react";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 const oswald = Oswald({ subsets: ["latin"], variable: "--font-oswald" });
@@ -24,7 +25,9 @@ export default function RootLayout({
     <html lang="en" className={`${inter.variable} ${oswald.variable}`}>
       <body className="flex min-h-screen flex-col bg-bg font-sans text-white antialiased">
         <PlanProvider>
+          <Suspense fallback={<div className="h-16 border-b border-line" />}>
          <Navbar></Navbar>
+          </Suspense>
           <main className="flex-1">{children}</main>
           
           <ToastContainer theme="dark" position="bottom-right" />
