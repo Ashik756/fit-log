@@ -1,3 +1,4 @@
+import { ArrowDown } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 
@@ -28,9 +29,10 @@ export default function Hero() {
 
                     <Link
                         href="#library"
-                        className="mt-8 inline-block rounded-lg bg-accent px-7 py-4 text-sm font-bold tracking-wide text-black transition hover:brightness-110"
+                        className="mt-8 inline-flex items-center gap-2 rounded-lg bg-accent px-7 py-4 text-sm font-bold tracking-wide text-black transition hover:brightness-110"
                     >
                         BROWSE WORKOUTS
+                        <ArrowDown className="size-4" />
                     </Link>
                 </div>
 

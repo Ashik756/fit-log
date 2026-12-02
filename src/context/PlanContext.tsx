@@ -12,7 +12,6 @@ interface PlanContextType {
   removeFromPlan: (id: number) => void;
   removeFromSaved: (id: number) => void;
   markAsDone: (id: number) => void;
-  metrics: { exercises: number; minutes: number; calories: number };
 }
 
 const PlanContext = createContext<PlanContextType | null>(null);
@@ -60,15 +59,14 @@ export function PlanProvider({ children }: { children: React.ReactNode }) {
     toast.success("Workout done! Great job! 🎉");
   };
 
-  const metrics = {
-    exercises: plan.length,
-    minutes: plan.reduce((total, item) => total + item.duration, 0),
-    calories: plan.reduce((total, item) => total + item.caloriesBurned, 0),
-  };
-
   const value: PlanContextType = {
-    plan, saved, addToPlan, addToSaved,
-    removeFromPlan, removeFromSaved, markAsDone, metrics,
+    plan,
+    saved,
+    addToPlan,
+    addToSaved,
+    removeFromPlan,
+    removeFromSaved,
+    markAsDone,
   };
 
   return <PlanContext.Provider value={value}>{children}</PlanContext.Provider>;

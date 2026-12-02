@@ -48,18 +48,24 @@ export default function Navbar() {
 
         {/* Desktop counters */}
         <div className="hidden items-center gap-6 text-sm md:flex">
-          <span className="flex items-center gap-2">
+          <Link
+            href="/my-plan"
+            className="flex items-center gap-2 transition hover:text-accent"
+          >
             Plan
             <span className="grid h-6 min-w-6 place-items-center rounded-full bg-accent px-1.5 text-xs font-bold text-black">
               {plan.length}
             </span>
-          </span>
-          <span className="flex items-center gap-2 text-white/60">
+          </Link>
+          <Link
+            href="/my-plan"
+            className="flex items-center gap-2 text-white/60 transition hover:text-white"
+          >
             Saved
             <span className="grid h-6 min-w-6 place-items-center rounded-full border border-line px-1.5 text-xs font-bold text-white">
               {saved.length}
             </span>
-          </span>
+          </Link>
         </div>
 
         {/* Mobile toggle */}
@@ -99,18 +105,26 @@ export default function Navbar() {
           })}
 
           <div className="mt-auto space-y-3">
-            <div className="flex items-center justify-between rounded-xl bg-bg px-4 py-4">
+            <Link
+              href="/my-plan"
+              onClick={closeMenu}
+              className="flex items-center justify-between rounded-xl bg-bg px-4 py-4"
+            >
               <span className="text-white/80">Plan</span>
               <span className="grid size-8 place-items-center rounded-full bg-accent text-sm font-bold text-black">
                 {plan.length}
               </span>
-            </div>
-            <div className="flex items-center justify-between rounded-xl bg-bg px-4 py-4">
+            </Link>
+            <Link
+              href="/my-plan"
+              onClick={closeMenu}
+              className="flex items-center justify-between rounded-xl bg-bg px-4 py-4"
+            >
               <span className="text-white/60">Saved</span>
               <span className="grid size-8 place-items-center rounded-full border border-line text-sm font-bold">
                 {saved.length}
               </span>
-            </div>
+            </Link>
             <p className="pt-2 text-xs tracking-widest text-white/40">
               TRAIN HARD. LOG HONEST.
             </p>
