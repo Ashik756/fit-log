@@ -1,37 +1,49 @@
-# 🏋️‍♂️ FitLog
+# 💪 FitLog
 
-A sleek, responsive workout tracking web application built with Next.js. Explore a curated exercise library, inspect step-by-step workout breakdowns, bookmark routines for future sessions, and organize a focused daily workout plan.
+A dark, no-nonsense gym companion. Browse a library of lifts, lock your favourites into today's plan, save others for later, and log every set you finish.
 
-## Tech Stack
+🔗 **Live Site:** https://fit-log-inky-iota.vercel.app
+📦 **Repository:** https://github.com/Ashik756/fit-log
 
-- **Framework:** Next.js & React
-- **Styling:** Tailwind CSS
-- **State Management:** Context API
-- **UI & Notifications:** React Icons, React Toastify
+---
 
-## Core Highlights
+## 🛠️ Technologies Used
 
-- **Responsive Workout Library:** Seamlessly browse exercises and key metrics across mobile, tablet, and desktop viewports.
-- **In-Depth Exercise Breakdowns:** Access essential details including required equipment, difficulty level, sets, reps, estimated calories, and form instructions.
-- **Focused Daily Planning:** Build **Today's Plan** with up to 5 targeted exercises per session.
-- **Bookmarking & Organization:** Save workouts for later and manage your active and saved routines from the dedicated **My Plan** dashboard.
-- **Live Workout Metrics:** Automatically track total exercises, active minutes, and projected calorie burn in real time.
-- **Smart Sorting:** Quickly filter and order workouts by duration, calorie output, or user rating.
-- **Session Actions:** Mark completed exercises as done with instant feedback or remove items from any list effortlessly.
+- **Next.js 16** (App Router)
+- **React** + **TypeScript**
+- **Tailwind CSS**
+- **Context API** for plan and saved state
+- **react-toastify** for toast notifications
+- **lucide-react** for icons
 
-## Feature Breakdown
+---
 
-### 1. Sort & Discover Workouts
-Users can organize the workout library by **Duration**, **Calories**, or **Rating**, making it fast and intuitive to find exercises that match their available time and fitness goals.
+## ✨ Key Features
 
-### 2. Build Today's Plan
-Select and add preferred exercises to **Today's Plan** to structure a custom daily session. The plan caps at **5 workouts** to keep routines focused, automatically updating the exercise counter and live session metrics with every addition.
+1. **Workout Library:** 12 lifts fetched from an API and shown as cards in a responsive grid (3 columns on large screens).
+2. **Workout Details:** a two-column page with a specs table (equipment, difficulty, sets, reps, duration, calories, rating) and step-by-step instructions.
+3. **Today's Plan and Saved:** add a lift to today's plan (maximum five) or save it for later, with a toast message for every action.
+4. **My Plan Dashboard:** live Exercises, Minutes and Calories totals for the active tab, switchable between Today's Plan and Saved.
+5. **Sort, Mark as Done and Remove:** sort by duration, calories or rating, mark a lift as done, or remove it from the list.
+6. **Live Navbar Counters:** the Plan and Saved badges update instantly and link to the My Plan page.
+7. **Fully Responsive:** works on mobile, tablet and desktop, with a full-screen mobile menu, loading states, and a custom 404 page.
 
-### 3. Bookmark for Later
-Spot an interesting routine for another day? Users can save workouts with a single click. All bookmarked exercises are neatly stored under the **Saved** tab on the **My Plan** page for quick retrieval.
+---
 
-### 4. Complete & Track Progress
-Once an exercise in the active plan is finished, users can mark it as **Done**. A confirmation toast notifies the user, and the completed workout is cleared from the active session queue.
+## 🚀 Getting Started
 
-### 5. Flexible List Management
-Users retain full control over their routines and can remove any exercise from **Today's Plan** or the **Saved** list at any time. All counters and workout statistics recalculate instantaneously upon removal.
+```bash
+git clone https://github.com/your-username/fitlog.git
+cd fitlog
+npm install
+npm run dev
+```
+
+Open [http://localhost:3000](http://localhost:3000) in your browser.
+
+---
+
+## 🔌 API
+
+- All workouts: `https://api.abcz.workers.dev/api/fitlog`
+- Single workout: `https://api.abcz.workers.dev/api/fitlog/:id`
