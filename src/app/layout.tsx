@@ -6,6 +6,7 @@ import { PlanProvider } from "@/context/PlanContext";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import { Suspense } from "react";
+import Footer from "@/components/Footer";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 const oswald = Oswald({ subsets: ["latin"], variable: "--font-oswald" });
@@ -29,7 +30,7 @@ export default function RootLayout({
          <Navbar></Navbar>
           </Suspense>
           <main className="flex-1">{children}</main>
-          
+          <Footer></Footer>
           <ToastContainer theme="dark" position="bottom-right" />
         </PlanProvider>
       </body>
